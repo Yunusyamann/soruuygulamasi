@@ -1,0 +1,17 @@
+{% extends 'quiz/base.html' %}
+{% load static %}
+{% block title %}Oyun{% endblock %}
+{% block content %}
+<div id="countdown" class="display-1 text-center mb-4"></div>
+<div id="question-box" class="card mb-4 d-none">
+  <div class="card-body">
+    <h5 id="question-text" class="card-title"></h5>
+    <div id="choices" class="d-grid gap-2"></div>
+  </div>
+</div>
+<div id="scoreboard" class="d-none">
+  <h4>Skor Tablosu</h4>
+  <ul id="scores" class="list-group"></ul>
+</div>
+<script src="{% static 'quiz/game.js' %}"></script>
+{% endblock %}

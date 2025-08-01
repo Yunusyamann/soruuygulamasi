@@ -1,0 +1,158 @@
+
+/* ----------------------------------------
+   Modern Bootstrap-compatible theme
+----------------------------------------- */
+
+/* Theme colors */
+:root {
+  --bs-primary:    #4e73df;
+  --bs-secondary:  #1cc88a;
+  --bs-success:    #1cc88a;
+  --bs-danger:     #e74a3b;
+  --bs-warning:    #f6c23e;
+  --bs-info:       #36b9cc;
+  --bs-light:      #f8f9fc;
+  --bs-dark:       #5a5c69;
+  --font-sans:     'Inter', system-ui, -apple-system, BlinkMacSystemFont;
+}
+
+/* Base styles */
+body {
+  font-family: var(--font-sans);
+  background-color: var(--bs-light);
+  color: var(--bs-dark);
+  line-height: 1.6;
+}
+
+/* Navbar */
+.navbar {
+  background-color: var(--bs-primary) !important;
+}
+.navbar-brand, .navbar-nav .nav-link {
+  color: #fff !important;
+}
+.navbar-brand:hover, .navbar-nav .nav-link:hover {
+  color: #f8f9fc !important;
+}
+
+/* Cards */
+.card {
+  border: none;
+  border-radius: .75rem;
+  box-shadow: 0 0.25rem 0.5rem rgba(0,0,0,0.1);
+}
+.card-header {
+  background-color: var(--bs-primary);
+  color: #fff;
+  border-bottom: none;
+  border-top-left-radius: .75rem;
+  border-top-right-radius: .75rem;
+}
+
+/* Buttons */
+.btn-primary {
+  background-color: var(--bs-primary);
+  border-color: var(--bs-primary);
+  transition: background-color .2s ease;
+}
+.btn-primary:hover {
+  background-color: darken(var(--bs-primary), 5%);
+}
+.btn-secondary {
+  background-color: var(--bs-secondary);
+  border-color: var(--bs-secondary);
+}
+.btn {
+  border-radius: .5rem;
+  padding: .5rem 1rem;
+  font-weight: 500;
+}
+
+/* Form inputs */
+.form-control {
+  border-radius: .5rem;
+  box-shadow: none;
+  border: 1px solid #d1d3e2;
+}
+.form-control:focus {
+  border-color: var(--bs-primary);
+  box-shadow: 0 0 0 .2rem rgba(78,115,223,.25);
+}
+
+/* Lobby list */
+#player-list {
+  list-style: none;
+  padding: 0;
+}
+#player-list li {
+  padding: .5rem;
+  margin-bottom: .25rem;
+  background: #fff;
+  border-radius: .5rem;
+  box-shadow: 0 .125rem .25rem rgba(0,0,0,0.05);
+  display: flex;
+  align-items: center;
+}
+#player-list li .avatar {
+  width: 32px;
+  height: 32px;
+  background: var(--bs-secondary);
+  color: #fff;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: .75rem;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+/* Question area */
+#question-container {
+  margin-top: 2rem;
+}
+#question-text {
+  font-size: 1.25rem;
+  margin-bottom: 1rem;
+}
+.option-btn {
+  width: 100%;
+  text-align: left;
+  margin-bottom: .5rem;
+  padding: .75rem 1rem;
+  border-radius: .5rem;
+  border: 1px solid #d1d3e2;
+  background: #fff;
+  transition: background .2s ease, border-color .2s ease;
+}
+.option-btn:hover {
+  background: var(--bs-light);
+  border-color: var(--bs-primary);
+}
+.option-btn.disabled {
+  pointer-events: none;
+  opacity: .6;
+}
+
+/* Countdown timer */
+#timer {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--bs-danger);
+}
+
+/* Score table */
+.table thead {
+  background: var(--bs-primary);
+  color: #fff;
+}
+.table tbody tr:nth-child(odd) {
+  background: #f8f9fc;
+}
+.table td, .table th {
+  vertical-align: middle;
+}
+
+/* Utility tweaks */
+.text-primary { color: var(--bs-primary) !important; }
+.bg-primary { background-color: var(--bs-primary) !important; }

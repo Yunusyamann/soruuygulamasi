@@ -1,0 +1,20 @@
+{% extends 'quiz/base.html' %}
+{% load static %}
+{% block title %}Lobi{% endblock %}
+
+{% block content %}
+  <h4>Lobi – Oda {{ session_id }}</h4>
+
+  <ul id="players" class="list-group mb-3"></ul>
+  <div class="d-flex gap-2">
+    <button id="join-btn" class="btn btn-secondary" disabled>Katıl</button>
+    <button id="start-btn" class="btn btn-success" disabled>Başlat</button>
+  </div>
+
+  <script>
+    const SESSION_ID = "{{ session_id }}";
+    const HOST_NAME  = "{{ host_name }}";
+    console.log("Oda:", SESSION_ID, "Host:", HOST_NAME);
+  </script>
+  <script src="{% static 'quiz/lobby.js' %}"></script>
+{% endblock %}
